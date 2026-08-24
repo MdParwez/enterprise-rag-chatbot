@@ -1,4 +1,4 @@
-# Enterprise RAG Chatbot
+# Enterprise RAG Chatbot:
 
 > A production-shaped knowledge assistant that turns your documents into a searchable, cited, voice-enabled workspace.
 
